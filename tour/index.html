@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111419">
+  <title>FrameParley · Quick tour</title>
+  <meta name="description" content="Mark a detail in a video, attach a timecoded note and compare two cuts.">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
+  <link rel="stylesheet" href="tour.css">
+  <script src="tour.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="kicker">
+      <span class="tour">Quick tour</span>
+      <span class="category">Video review</span>
+    </div>
+    <nav aria-label="Language">
+      <span lang="en" aria-current="page">English</span>
+      <a lang="zh-Hans" hreflang="zh-Hans" href="zh.html">简体中文</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <div>
+        <h1>FrameParley</h1>
+        <p>Mark a detail in a video, attach a timecoded note and compare two cuts.</p>
+      </div>
+      <a class="launch" href="../">Try demo <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="walkthrough">
+      <figure>
+        <div class="screen">
+          <video id="demo" width="1920" height="1080" poster="poster.jpg" src="demo.mp4"
+                 controls playsinline preload="none" aria-label="FrameParley · Quick tour">
+            <track kind="captions" srclang="en" label="English" src="en.vtt" default>
+            <track kind="captions" srclang="zh-Hans" label="简体中文" src="zh.vtt">
+          </video>
+          <img src="poster.jpg" width="1920" height="1080" alt="An orange ellipse marks the date picker in the Orbit video beside a list of timecoded review notes." hidden>
+        </div>
+        <figcaption>
+          <span class="captions"><span aria-hidden="true">CC</span> English · 简体中文</span>
+          <a href="poster.jpg">View still <span aria-hidden="true">↗</span></a>
+        </figcaption>
+        <p id="unavailable" class="message" tabindex="-1" role="status" hidden>Video unavailable. Follow the written steps in Chapters.</p>
+        <p id="missing-track" class="message" role="status" hidden>A caption track is unavailable. Each chapter includes written instructions.</p>
+      </figure>
+
+      <section aria-labelledby="chapters" data-play="Play from">
+        <div class="section-heading">
+          <h2 id="chapters">Chapters</h2>
+          <span class="duration">0:16</span>
+        </div>
+        <ol role="list">
+          <li>
+            <h3 data-start="0.000"><span class="time">0:00</span> Jump to a note</h3>
+            <p>In the <strong>Orbit</strong> demo, select the feedback timecode <strong>00:06.440</strong>. The player jumps to the date picker.</p>
+          </li>
+          <li>
+            <h3 data-start="2.788"><span class="time">0:02</span> Circle the detail</h3>
+            <p>Select the ellipse tool below the filmstrip. Drag around the date picker in the upper right of the picture.</p>
+          </li>
+          <li>
+            <h3 data-start="6.089"><span class="time">0:06</span> Save the annotation</h3>
+            <p>Write a note asking for the menu to settle before the cut. Choose <strong>Post</strong> to save the drawing and timecode together.</p>
+          </li>
+          <li>
+            <h3 data-start="10.821"><span class="time">0:10</span> Compare revisions</h3>
+            <p>Open <strong>Compare</strong> and choose <strong>V01</strong>. The demo uses a grayscale copy of Orbit as the reference. Seek on the left to compare the same instant on the right.</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Demo feedback stays in this browser. Reviewing with a team requires a self-hosted server.</p>
+    <div>
+      <a href="https://github.com/cobalt-otter/frameparley">Source code</a>
+      <a href="https://github.com/cobalt-otter/frameparley/releases/tag/v0.1.0">Download <span>v0.1.0</span></a>
+    </div>
+  </footer>
+</body>
+</html>
