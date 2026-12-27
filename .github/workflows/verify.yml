@@ -1,0 +1,49 @@
+name: Verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GOTOOLCHAIN: go1.27.5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@44694675825211faa026b3c33043df3e48a5fa00 # v6.0.0
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Check module, source and service
+        run: |
+          go version
+          go mod download
+          go mod verify
+          test -z "$(gofmt -l main.go internal)"
+          go vet ./...
+          go test -race -count=1 ./...
+          go build -mod=readonly -trimpath -o frameparley .
+          ./frameparley -version
+      - name: Check the application and offline demo
+        run: |
+          npm ci --ignore-scripts
+          npm run check
+          npm run demo
+          npx --no-install playwright install --with-deps chromium
+          npm test
+      - name: Check portable archive
+        run: |
+          python3 scripts/package.py --target linux-amd64
+          git diff --exit-code
