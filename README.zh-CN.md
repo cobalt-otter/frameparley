@@ -2,7 +2,7 @@
 
 **为小型创作团队设计的私有视频审片工具。** 在画面上标出修改位置，围绕具体时刻讨论，对照新旧版本并记录每位审片人的意见。
 
-[下载服务端](https://github.com/cobalt-otter/frameparley/releases/tag/v0.1.0) · [English](README.md) · [体验 Orbit 演示](https://cobalt-otter.github.io/frameparley/) · [部署与运维](docs/operations.md) · [源代码](https://github.com/cobalt-otter/frameparley)
+[下载服务端](https://github.com/cobalt-otter/frameparley/releases/tag/v0.1.0) · [English](README.md) · [体验 Orbit 演示](https://cobalt-otter.github.io/frameparley/) · [看分段演示](https://cobalt-otter.github.io/frameparley/tour/zh.html) · [部署与运维](docs/operations.md) · [源代码](https://github.com/cobalt-otter/frameparley)
 
 [![FrameParley 审片界面，展示 Orbit 演示视频中的收入提示框、带时间码的讨论以及时间轴缩略图](docs/studio.png)](https://cobalt-otter.github.io/frameparley/)
 

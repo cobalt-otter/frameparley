@@ -2,7 +2,7 @@
 
 **Private video review for small creative teams.** Draw on a cut, discuss the exact moment, then compare the revision and record each reviewer’s decision.
 
-[Download the server](https://github.com/cobalt-otter/frameparley/releases/tag/v0.1.0) · [简体中文](README.zh-CN.md) · [Try the Orbit demo](https://cobalt-otter.github.io/frameparley/) · [Operations](docs/operations.md) · [Source](https://github.com/cobalt-otter/frameparley)
+[Download the server](https://github.com/cobalt-otter/frameparley/releases/tag/v0.1.0) · [简体中文](README.zh-CN.md) · [Try the Orbit demo](https://cobalt-otter.github.io/frameparley/) · [Watch the quick tour](https://cobalt-otter.github.io/frameparley/tour/) · [Operations](docs/operations.md) · [Source](https://github.com/cobalt-otter/frameparley)
 
 [![FrameParley showing a highlighted revenue tooltip, timecoded discussion and a filmstrip of the Orbit walkthrough](docs/studio.png)](https://cobalt-otter.github.io/frameparley/)
 
